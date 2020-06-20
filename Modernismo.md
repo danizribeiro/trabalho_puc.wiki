@@ -1,4 +1,4 @@
-#Modernismo
+# Modernismo
 
 [Tarsila do Amaral](https://github.com/danizribeiro/trabalho_puc/wiki/Tarsila-do-Amaral)
 
