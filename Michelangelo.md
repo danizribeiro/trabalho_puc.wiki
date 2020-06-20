@@ -2,7 +2,7 @@
 
 escola artística: Renascimento
 
-![](https://pt.wikipedia.org/wiki/Michelangelo#/media/Ficheiro:Daniele_ricciardelli_da_Volterra,_ritratto_di_michelangelo.JPG)
+![](https://upload.wikimedia.org/wikipedia/commons/7/71/Michelangelo_-_Cristo_Juiz2.jpg)
 
 
 ano de nascimento: 1475
