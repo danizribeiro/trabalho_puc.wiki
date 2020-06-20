@@ -1,6 +1,6 @@
 # Rembrandt
 
-escola artística: Barroco
+escola artística: [Barroco](https://github.com/danizribeiro/trabalho_puc/wiki/Barroco)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg/330px-Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg)
 
