@@ -15,4 +15,5 @@ Quadros:
 ![](https://upload.wikimedia.org/wikipedia/commons/7/71/Michelangelo_-_Cristo_Juiz2.jpg)
 
 nome do quadro: Maria e Jesus, detalhe do Juízo Final
+
 localização: Capela Sistina, Vaticano
