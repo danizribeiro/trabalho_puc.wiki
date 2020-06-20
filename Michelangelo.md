@@ -10,7 +10,7 @@ ano de falecimento: 1564
 
 
 
-\Quadros:
+Quadros:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/7/71/Michelangelo_-_Cristo_Juiz2.jpg)
 
